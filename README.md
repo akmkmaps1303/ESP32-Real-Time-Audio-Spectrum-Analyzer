@@ -9,7 +9,7 @@ a real-time 16-band frequency spectrum.
 
 ## Project Documentation
 
-[View the complete project](Project_04_DSP/README.md)
+[View the complete project](Project_01_DSP/README.md)
 
 ## Technical Highlights
 
